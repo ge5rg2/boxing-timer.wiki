@@ -71,8 +71,8 @@ This document is a Backend API specifictaion for implement of Boxing-Timer APP
 
 * `GET /` - [[해당 라운드 내 컴비네이션 목록 | Round-Combinations-List]]
 * `POST /` - [[컴비네이션 추가(start_time, duration 등 포함) | Round-Combinations-Add]]
-* `PATCH /{combinationInRoundId}` - [[해당 액션 수정 | Round-Combinations-Edit]]
-* `DELETE /{combinationInRoundId}` - [[해당 액션 삭제 | Round-Combinations-Delete]]
+* `PATCH /{roundCombinationId}` - [[해당 액션 수정 | Round-Combinations-Edit]]
+* `DELETE /{roundCombinationId}` - [[해당 액션 삭제 | Round-Combinations-Delete]]
 
 ---
 
@@ -80,7 +80,15 @@ This document is a Backend API specifictaion for implement of Boxing-Timer APP
 
 * `GET /` - [[내 컴비네이션 전체 보기 | Combinations-List]]
 * `POST /` - [[새 컴비네이션 등록 | Combinations-Create]]
-* `PATCH /{combinationInRoundId}` - [[컴비네이션 수정 | Combinations-Edit]]
-* `DELETE /{combinationInRoundId}` - [[컴비네이션 삭제 | Combinations-Delete]]
+* `PATCH /{combinationId}` - [[컴비네이션 수정 | Combinations-Edit]]
+* `DELETE /{combinationId}` - [[컴비네이션 삭제 | Combinations-Delete]]
+
+---
+
+### 🧪 Workouts - `/api/v1/workouts`
+* `POST /start` – [[운동 세션 시작 | Workout-start]]
+* `PATCH /{sessionId}/complete` – [[운동 완료 | Workout-finish]]
+* `PATCH /{sessionId}/pause` – [[일시정지 | Workout-pause]] 
+* `GET /history` – [[세션 히스토리 | Workout-history]]
 
 ---
